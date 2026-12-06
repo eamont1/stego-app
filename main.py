@@ -1027,7 +1027,7 @@ set_site_information(
         "https://docs.python.org/3/library/struct.html",
     ],
     planning=["Copy of CS1 Final Project 1_ Design(1).docx"],  # TODO: match your uploaded file name
-    links=["https://github.com/GitCat3/stego-app"],
+    links=["https://github.com/eamont1/stego-app"],
 )
 hide_debug_information()
 
